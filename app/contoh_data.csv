@@ -1,0 +1,15 @@
+comment_id,video_id,teks_bersih,tahap1,tahap2,tahap2_selisih,tahap2_jelas,sub_materi,subtopik,mandiri
+contoh-001,contoh-v01,makasih kak penjelasannya enak diikuti,Noise,,,False,Aljabar,,False
+contoh-002,contoh-v01,kenapa limit x mendekati 2 boleh dicoret padahal penyebutnya jadi 0?,Substantif,Konsep,0.71,True,Aljabar,"Makna limit, limit kiri/kanan",True
+contoh-003,contoh-v01,pas memfaktorkan x kuadrat dikurang 5x tambah 6 saya bingung cari angkanya,Substantif,Prasyarat,0.83,True,Aljabar,Memfaktorkan / bentuk kuadrat,True
+contoh-004,contoh-v01,kalau hasil substitusi 0/0 harus pakai pemfaktoran atau sekawan ya kak?,Substantif,Prosedur,0.64,True,Aljabar,Perkalian sekawan,True
+contoh-005,contoh-v02,semangat terus bikin videonya,Noise,,,False,Aljabar,,False
+contoh-006,contoh-v02,bisa minta contoh soal limit yang pakai perkalian sekawan lagi kak?,Substantif,Minta contoh,0.58,True,Aljabar,Soal latihan tambahan,True
+contoh-007,contoh-v02,"kenapa harus dikali sekawan dulu, tidak langsung disubstitusi saja?",Substantif,Prosedur,0.77,True,Aljabar,Perkalian sekawan,True
+contoh-008,contoh-v03,nilai sin 30 derajat itu setengah atau akar tiga per dua sih?,Substantif,Prasyarat,0.88,True,Trigonometri,Nilai & identitas trigonometri,True
+contoh-009,contoh-v03,rumus limit sin x per x sama dengan 1 itu dipakai kapan saja?,Substantif,Prosedur,0.69,True,Trigonometri,Rumus limit trigonometri,True
+contoh-010,contoh-v03,hadir dari kelas sebelas,Noise,,,False,Trigonometri,,False
+contoh-011,contoh-v04,limit tak hingga itu artinya nilainya tidak ada atau sangat besar?,Substantif,Konsep,0.62,True,Tak hingga,Limit tak hingga,True
+contoh-012,contoh-v04,"kalau dibagi pangkat tertinggi penyebut hasilnya beda dengan pembilang, mana yang benar?",Substantif,Prosedur,0.55,True,Tak hingga,Bagi pangkat tertinggi,True
+contoh-013,contoh-v04,videonya membantu banget buat ulangan besok,Noise,,,False,Tak hingga,,False
+contoh-014,contoh-v04,minta pembahasan langkah demi langkah untuk soal latihan terakhir dong,Substantif,Minta contoh,0.49,False,Tak hingga,Pembahasan langkah demi langkah,False

@@ -1,0 +1,36 @@
+# Data komentar YouTube (tidak dipublikasikan)
+data/
+app/predictions.csv
+
+# Kredensial
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Checkpoint model besar (lihat model/BACA_SAYA.txt)
+model/*
+!model/BACA_SAYA.txt
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Keluaran sementara
+results/leaderboard/
+_hf_kosong/
+*.tmp
+*.log
+~$*
+.DS_Store
+Thumbs.db

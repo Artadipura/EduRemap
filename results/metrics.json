@@ -1,0 +1,995 @@
+{
+  "contoh": false,
+  "data": {
+    "komentar_mentah": 4071,
+    "video": 30,
+    "berlabel": 4071,
+    "uji": 650,
+    "substantif_berlabel": 870
+  },
+  "kappa": {
+    "n_subset": 300,
+    "anotator_A_vs_B": 0.799,
+    "jenis_A_vs_B": 0.755,
+    "B_mengubah": 324,
+    "uji_terverifikasi": true,
+    "uji_dikoreksi": 13,
+    "uji_n": 657,
+    "llm_vs_final": 0.902
+  },
+  "tahap1": {
+    "Majority class": {
+      "jenis": "Baseline aturan",
+      "precision": 0.443,
+      "recall": 0.5,
+      "macro_f1": 0.47,
+      "accuracy": 0.886,
+      "weighted_f1": 0.833,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.886,
+          "recall": 1.0,
+          "f1": 0.94,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "n": 72
+        }
+      }
+    },
+    "Aturan kata kunci": {
+      "jenis": "Baseline aturan",
+      "precision": 0.849,
+      "recall": 0.87,
+      "macro_f1": 0.859,
+      "accuracy": 0.942,
+      "weighted_f1": 0.942,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.971,
+          "recall": 0.963,
+          "f1": 0.967,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.727,
+          "recall": 0.778,
+          "f1": 0.752,
+          "n": 72
+        }
+      }
+    },
+    "TF-IDF + Naive Bayes": {
+      "jenis": "Baseline model",
+      "precision": 0.95,
+      "recall": 0.966,
+      "macro_f1": 0.958,
+      "accuracy": 0.983,
+      "weighted_f1": 0.983,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.993,
+          "recall": 0.988,
+          "f1": 0.99,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.907,
+          "recall": 0.944,
+          "f1": 0.925,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.929,
+        0.98
+      ],
+      "latih_f1": 0.962,
+      "cv_f1": 0.928,
+      "cv_f1_mentah": 0.9282560272357563,
+      "parameter": {
+        "multinomialnb__alpha": 1.0
+      }
+    },
+    "TF-IDF + Linear SVM": {
+      "jenis": "Kandidat",
+      "precision": 0.933,
+      "recall": 0.943,
+      "macro_f1": 0.938,
+      "accuracy": 0.975,
+      "weighted_f1": 0.975,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.988,
+          "recall": 0.984,
+          "f1": 0.986,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.878,
+          "recall": 0.903,
+          "f1": 0.89,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.907,
+        0.967
+      ],
+      "latih_f1": 0.989,
+      "cv_f1": 0.946,
+      "cv_f1_mentah": 0.9457045748190392,
+      "parameter": {
+        "linearsvc__C": 0.1
+      }
+    },
+    "TF-IDF + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.945,
+      "recall": 0.945,
+      "macro_f1": 0.945,
+      "accuracy": 0.978,
+      "weighted_f1": 0.978,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.988,
+          "recall": 0.988,
+          "f1": 0.988,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.903,
+          "recall": 0.903,
+          "f1": 0.903,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.913,
+        0.972
+      ],
+      "latih_f1": 0.998,
+      "cv_f1": 0.945,
+      "cv_f1_mentah": 0.9448151343020642,
+      "parameter": {
+        "logisticregression__C": 5
+      }
+    },
+    "TF-IDF+Leksikon + Complement NB": {
+      "jenis": "Kandidat",
+      "precision": 0.842,
+      "recall": 0.952,
+      "macro_f1": 0.886,
+      "accuracy": 0.946,
+      "weighted_f1": 0.95,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.994,
+          "recall": 0.945,
+          "f1": 0.969,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.69,
+          "recall": 0.958,
+          "f1": 0.802,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.845,
+        0.923
+      ],
+      "latih_f1": 0.944,
+      "cv_f1": 0.911,
+      "cv_f1_mentah": 0.9114768474764119,
+      "parameter": {
+        "complementnb__alpha": 0.1,
+        "featureunion__fiturleksikon__bobot": 3.0
+      }
+    },
+    "TF-IDF+Leksikon + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.895,
+      "recall": 0.937,
+      "macro_f1": 0.915,
+      "accuracy": 0.964,
+      "weighted_f1": 0.965,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.987,
+          "recall": 0.972,
+          "f1": 0.979,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.802,
+          "recall": 0.903,
+          "f1": 0.85,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.878,
+        0.946
+      ],
+      "latih_f1": 0.999,
+      "cv_f1": 0.945,
+      "cv_f1_mentah": 0.9445410554615659,
+      "parameter": {
+        "featureunion__fiturleksikon__bobot": 0.5,
+        "logisticregression__C": 10
+      }
+    },
+    "LaBSE+Leksikon + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.894,
+      "recall": 0.963,
+      "macro_f1": 0.924,
+      "accuracy": 0.967,
+      "weighted_f1": 0.968,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.995,
+          "recall": 0.968,
+          "f1": 0.981,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.793,
+          "recall": 0.958,
+          "f1": 0.868,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.891,
+        0.955
+      ],
+      "latih_f1": 0.971,
+      "cv_f1": 0.943,
+      "cv_f1_mentah": 0.9427678014360457,
+      "parameter": {
+        "logisticregression__C": 10
+      }
+    },
+    "IndoBERT + Linear SVM": {
+      "jenis": "Kandidat",
+      "precision": 0.951,
+      "recall": 0.973,
+      "macro_f1": 0.962,
+      "accuracy": 0.984,
+      "weighted_f1": 0.984,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.995,
+          "recall": 0.988,
+          "f1": 0.991,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.908,
+          "recall": 0.958,
+          "f1": 0.932,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.936,
+        0.982
+      ],
+      "latih_f1": 0.988,
+      "cv_f1": 0.947,
+      "cv_f1_mentah": 0.9471452875162983,
+      "parameter": {
+        "C": 0.01
+      }
+    },
+    "IndoBERT + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.945,
+      "recall": 0.972,
+      "macro_f1": 0.958,
+      "accuracy": 0.983,
+      "weighted_f1": 0.983,
+      "per_kelas": {
+        "Noise": {
+          "precision": 0.995,
+          "recall": 0.986,
+          "f1": 0.99,
+          "n": 562
+        },
+        "Substantif": {
+          "precision": 0.896,
+          "recall": 0.958,
+          "f1": 0.926,
+          "n": 72
+        }
+      },
+      "ik95": [
+        0.932,
+        0.981
+      ],
+      "latih_f1": 0.985,
+      "cv_f1": 0.948,
+      "cv_f1_mentah": 0.9477114480915535,
+      "parameter": {
+        "C": 0.1
+      }
+    }
+  },
+  "tahap2": {
+    "Majority class": {
+      "jenis": "Baseline aturan",
+      "precision": 0.17,
+      "recall": 0.25,
+      "macro_f1": 0.202,
+      "accuracy": 0.681,
+      "weighted_f1": 0.551,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.681,
+          "recall": 1.0,
+          "f1": 0.81,
+          "n": 49
+        }
+      }
+    },
+    "Kamus kata kunci": {
+      "jenis": "Baseline aturan",
+      "precision": 0.577,
+      "recall": 0.437,
+      "macro_f1": 0.483,
+      "accuracy": 0.611,
+      "weighted_f1": 0.595,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.286,
+          "recall": 0.222,
+          "f1": 0.25,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.333,
+          "recall": 0.25,
+          "f1": 0.286,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.691,
+          "recall": 0.776,
+          "f1": 0.731,
+          "n": 49
+        }
+      }
+    },
+    "TF-IDF + Naive Bayes": {
+      "jenis": "Baseline model",
+      "precision": 0.723,
+      "recall": 0.607,
+      "macro_f1": 0.638,
+      "accuracy": 0.736,
+      "weighted_f1": 0.74,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.571,
+          "recall": 0.444,
+          "f1": 0.5,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.471,
+          "recall": 0.667,
+          "f1": 0.552,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.851,
+          "recall": 0.816,
+          "f1": 0.833,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.396,
+        0.79
+      ],
+      "latih_f1": 0.972,
+      "cv_f1": 0.643,
+      "cv_f1_mentah": 0.6428548520912555,
+      "parameter": {
+        "multinomialnb__alpha": 0.1
+      }
+    },
+    "TF-IDF + Linear SVM": {
+      "jenis": "Kandidat",
+      "precision": 0.471,
+      "recall": 0.456,
+      "macro_f1": 0.453,
+      "accuracy": 0.694,
+      "weighted_f1": 0.697,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.667,
+          "recall": 0.444,
+          "f1": 0.533,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.389,
+          "recall": 0.583,
+          "f1": 0.467,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.83,
+          "recall": 0.796,
+          "f1": 0.812,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.33,
+        0.607
+      ],
+      "latih_f1": 1.0,
+      "cv_f1": 0.647,
+      "cv_f1_mentah": 0.6474431675142196,
+      "parameter": {
+        "linearsvc__C": 2
+      }
+    },
+    "TF-IDF + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.576,
+      "recall": 0.576,
+      "macro_f1": 0.569,
+      "accuracy": 0.694,
+      "weighted_f1": 0.704,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.571,
+          "recall": 0.444,
+          "f1": 0.5,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.389,
+          "recall": 0.583,
+          "f1": 0.467,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.844,
+          "recall": 0.776,
+          "f1": 0.809,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.355,
+        0.723
+      ],
+      "latih_f1": 1.0,
+      "cv_f1": 0.656,
+      "cv_f1_mentah": 0.6564798571489977,
+      "parameter": {
+        "logisticregression__C": 10
+      }
+    },
+    "TF-IDF+Leksikon + Complement NB": {
+      "jenis": "Kandidat",
+      "precision": 0.503,
+      "recall": 0.675,
+      "macro_f1": 0.54,
+      "accuracy": 0.639,
+      "weighted_f1": 0.658,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.444,
+          "recall": 0.444,
+          "f1": 0.444,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.389,
+          "recall": 0.583,
+          "f1": 0.467,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.846,
+          "recall": 0.673,
+          "f1": 0.75,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.341,
+        0.674
+      ],
+      "latih_f1": 0.934,
+      "cv_f1": 0.63,
+      "cv_f1_mentah": 0.6298449564441325,
+      "parameter": {
+        "complementnb__alpha": 0.3,
+        "featureunion__fiturleksikon__bobot": 3.0
+      }
+    },
+    "TF-IDF+Leksikon + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.721,
+      "recall": 0.617,
+      "macro_f1": 0.637,
+      "accuracy": 0.722,
+      "weighted_f1": 0.731,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.571,
+          "recall": 0.444,
+          "f1": 0.5,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.45,
+          "recall": 0.75,
+          "f1": 0.562,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.864,
+          "recall": 0.776,
+          "f1": 0.817,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.4,
+        0.787
+      ],
+      "latih_f1": 1.0,
+      "cv_f1": 0.655,
+      "cv_f1_mentah": 0.6549244967082231,
+      "parameter": {
+        "featureunion__fiturleksikon__bobot": 0.5,
+        "logisticregression__C": 10
+      }
+    },
+    "LaBSE+Leksikon + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.692,
+      "recall": 0.711,
+      "macro_f1": 0.7,
+      "accuracy": 0.681,
+      "weighted_f1": 0.691,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.7,
+          "recall": 0.778,
+          "f1": 0.737,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.267,
+          "recall": 0.333,
+          "f1": 0.296,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.8,
+          "recall": 0.735,
+          "f1": 0.766,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.524,
+        0.783
+      ],
+      "latih_f1": 0.927,
+      "cv_f1": 0.664,
+      "cv_f1_mentah": 0.6644777148410133,
+      "parameter": {
+        "logisticregression__C": 10,
+        "logisticregression__class_weight": "None"
+      }
+    },
+    "Ensembel LaBSE + IndoBERT + TF-IDF (LR)": {
+      "jenis": "Kandidat",
+      "precision": 0.746,
+      "recall": 0.8,
+      "macro_f1": 0.764,
+      "accuracy": 0.75,
+      "weighted_f1": 0.764,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.636,
+          "recall": 0.778,
+          "f1": 0.7,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.444,
+          "recall": 0.667,
+          "f1": 0.533,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.902,
+          "recall": 0.755,
+          "f1": 0.822,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.597,
+        0.848
+      ],
+      "latih_f1": 0.988,
+      "cv_f1": 0.709,
+      "cv_f1_mentah": 0.7089466887878693,
+      "parameter": {}
+    },
+    "IndoBERT + Linear SVM": {
+      "jenis": "Kandidat",
+      "precision": 0.728,
+      "recall": 0.746,
+      "macro_f1": 0.736,
+      "accuracy": 0.75,
+      "weighted_f1": 0.754,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.6,
+          "recall": 0.667,
+          "f1": 0.632,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.462,
+          "recall": 0.5,
+          "f1": 0.48,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.851,
+          "recall": 0.816,
+          "f1": 0.833,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.562,
+        0.824
+      ],
+      "latih_f1": 0.952,
+      "cv_f1": 0.628,
+      "cv_f1_mentah": 0.6280632451289193,
+      "parameter": {
+        "C": 0.01
+      }
+    },
+    "IndoBERT + Logistic Regression": {
+      "jenis": "Kandidat",
+      "precision": 0.742,
+      "recall": 0.774,
+      "macro_f1": 0.756,
+      "accuracy": 0.764,
+      "weighted_f1": 0.768,
+      "per_kelas": {
+        "Konsep": {
+          "precision": 0.636,
+          "recall": 0.778,
+          "f1": 0.7,
+          "n": 9
+        },
+        "Minta contoh": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "n": 2
+        },
+        "Prasyarat": {
+          "precision": 0.462,
+          "recall": 0.5,
+          "f1": 0.48,
+          "n": 12
+        },
+        "Prosedur": {
+          "precision": 0.87,
+          "recall": 0.816,
+          "f1": 0.842,
+          "n": 49
+        }
+      },
+      "ik95": [
+        0.584,
+        0.838
+      ],
+      "latih_f1": 0.956,
+      "cv_f1": 0.631,
+      "cv_f1_mentah": 0.6313444809257492,
+      "parameter": {
+        "C": 0.1
+      }
+    }
+  },
+  "terbaik": {
+    "tahap1": "IndoBERT + Logistic Regression",
+    "tahap2": "Ensembel LaBSE + IndoBERT + TF-IDF (LR)"
+  },
+  "pembanding": {
+    "Sentimen negatif (Chalkias et al., 2023)": {
+      "precision": 0.417,
+      "recall": 0.736,
+      "f1": 0.533
+    },
+    "Tanda tanya (Ming et al., 2025)": {
+      "precision": 0.773,
+      "recall": 0.708,
+      "f1": 0.739
+    },
+    "EduRemap": {
+      "precision": 0.896,
+      "recall": 0.958,
+      "f1": 0.926
+    }
+  },
+  "jsd": {
+    "Kata kunci mentah": 0.1025,
+    "EduRemap": 0.0239
+  },
+  "lintas_topik": {
+    "macro_f1": null
+  },
+  "peta_uji": {
+    "Label manusia (%)": {
+      "Konsep": 12.5,
+      "Prosedur": 68.1,
+      "Prasyarat": 16.7,
+      "Minta contoh": 2.8
+    },
+    "Kata kunci mentah (%)": {
+      "Konsep": 1.5,
+      "Prosedur": 95.2,
+      "Prasyarat": 1.8,
+      "Minta contoh": 1.4
+    },
+    "EduRemap (%)": {
+      "Konsep": 21.8,
+      "Prosedur": 50.6,
+      "Prasyarat": 23.0,
+      "Minta contoh": 4.6
+    }
+  },
+  "kurva_belajar": {
+    "tahap1": {
+      "tabel": [
+        {
+          "porsi": 0.2,
+          "n_latih": 629,
+          "macro_f1": 0.952,
+          "sd": 0.005
+        },
+        {
+          "porsi": 0.4,
+          "n_latih": 1258,
+          "macro_f1": 0.958,
+          "sd": 0.005
+        },
+        {
+          "porsi": 0.6,
+          "n_latih": 1888,
+          "macro_f1": 0.957,
+          "sd": 0.002
+        },
+        {
+          "porsi": 0.8,
+          "n_latih": 2517,
+          "macro_f1": 0.953,
+          "sd": 0.002
+        },
+        {
+          "porsi": 1.0,
+          "n_latih": 3147,
+          "macro_f1": 0.958,
+          "sd": 0.0
+        }
+      ],
+      "naik_80_ke_100": 0.005
+    },
+    "tahap2": {
+      "tabel": [
+        {
+          "porsi": 0.2,
+          "n_latih": 159,
+          "macro_f1": 0.635,
+          "sd": 0.025
+        },
+        {
+          "porsi": 0.4,
+          "n_latih": 319,
+          "macro_f1": 0.7,
+          "sd": 0.015
+        },
+        {
+          "porsi": 0.6,
+          "n_latih": 478,
+          "macro_f1": 0.73,
+          "sd": 0.033
+        },
+        {
+          "porsi": 0.8,
+          "n_latih": 638,
+          "macro_f1": 0.744,
+          "sd": 0.027
+        },
+        {
+          "porsi": 1.0,
+          "n_latih": 798,
+          "macro_f1": 0.764,
+          "sd": 0.0
+        }
+      ],
+      "naik_80_ke_100": 0.02
+    }
+  },
+  "konsistensi": [
+    {
+      "Sub-materi": "Semua",
+      "Video": 30,
+      "Komentar hambatan": 1054,
+      "Konsep": 14.3,
+      "Prosedur": 44.0,
+      "Prasyarat": 32.6,
+      "Minta contoh": 9.0,
+      "JSD thd keseluruhan": 0.0
+    },
+    {
+      "Sub-materi": "Aljabar",
+      "Video": 20,
+      "Komentar hambatan": 522,
+      "Konsep": 14.0,
+      "Prosedur": 33.7,
+      "Prasyarat": 41.6,
+      "Minta contoh": 10.7,
+      "JSD thd keseluruhan": 0.0094
+    },
+    {
+      "Sub-materi": "Trigonometri",
+      "Video": 5,
+      "Komentar hambatan": 221,
+      "Konsep": 10.4,
+      "Prosedur": 45.2,
+      "Prasyarat": 34.8,
+      "Minta contoh": 9.5,
+      "JSD thd keseluruhan": 0.0026
+    },
+    {
+      "Sub-materi": "Tak hingga",
+      "Video": 4,
+      "Komentar hambatan": 120,
+      "Konsep": 29.2,
+      "Prosedur": 40.0,
+      "Prasyarat": 23.3,
+      "Minta contoh": 7.5,
+      "JSD thd keseluruhan": 0.0254
+    },
+    {
+      "Sub-materi": "Campuran",
+      "Video": 1,
+      "Komentar hambatan": 191,
+      "Konsep": 10.5,
+      "Prosedur": 73.3,
+      "Prasyarat": 11.5,
+      "Minta contoh": 4.7,
+      "JSD thd keseluruhan": 0.0717
+    }
+  ],
+  "pemilihan_model": "macro-F1 validasi silang 5-fold berkelompok per video (StratifiedGroupKFold) pada data latih",
+  "belum_jelas": {
+    "ambang_cv": {
+      "ambang": 0.14,
+      "cakupan": 0.812,
+      "macro_f1_tercakup": 0.795,
+      "macro_f1_cv_penuh": 0.726
+    },
+    "uji": {
+      "ambang": 0.14,
+      "cakupan": 0.861,
+      "n_tercakup": 62,
+      "n_total": 72,
+      "macro_f1_tercakup": 0.809,
+      "accuracy_tercakup": 0.806
+    }
+  },
+  "rujukan_manusia": {
+    "tahap1_macro_f1_A_vs_label": 1.0,
+    "n_tahap1": 246,
+    "tahap2_macro_f1_A_vs_label": 0.827,
+    "n_tahap2": 45,
+    "tahap2_kappa": 0.755,
+    "model_vs_A_uji": {
+      "tahap1_macro_f1": 0.821,
+      "n_tahap1": 45,
+      "substantif_tahap1": 3,
+      "tahap2_akurasi": 1.0,
+      "n_tahap2": 3
+    }
+  },
+  "label_di_luar_korpus": 2
+}

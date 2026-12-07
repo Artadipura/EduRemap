@@ -1,0 +1,59 @@
+{
+  "sensitivitas_label_uji": {
+    "label final (koreksi tim)": {
+      "n": 72,
+      "distribusi": {
+        "Prosedur": 49,
+        "Prasyarat": 12,
+        "Konsep": 9,
+        "Minta contoh": 2
+      },
+      "final (ensembel)": {
+        "macro_f1": 0.764,
+        "macro_f1_tanpa_minta_contoh": 0.685,
+        "accuracy": 0.75
+      },
+      "sebelumnya (TF-IDF+LR)": {
+        "macro_f1": 0.569,
+        "macro_f1_tanpa_minta_contoh": 0.592,
+        "accuracy": 0.694
+      },
+      "tahap1_macro_f1": 0.958
+    },
+    "label LLM sebelum koreksi": {
+      "n": 77,
+      "distribusi": {
+        "Prosedur": 49,
+        "Prasyarat": 16,
+        "Konsep": 8,
+        "Minta contoh": 4
+      },
+      "final (ensembel)": {
+        "macro_f1": 0.669,
+        "macro_f1_tanpa_minta_contoh": 0.67,
+        "accuracy": 0.701
+      },
+      "sebelumnya (TF-IDF+LR)": {
+        "macro_f1": 0.516,
+        "macro_f1_tanpa_minta_contoh": 0.577,
+        "accuracy": 0.675
+      },
+      "tahap1_macro_f1": 0.96
+    }
+  },
+  "end_to_end": {
+    "n": 634,
+    "macro_f1_5_kelas": 0.711,
+    "macro_f1_4_jenis": 0.641,
+    "f1_per_kelas": {
+      "Noise": 0.99,
+      "Konsep": 0.48,
+      "Minta contoh": 0.8,
+      "Prasyarat": 0.483,
+      "Prosedur": 0.8
+    },
+    "substantif_terlewat_tahap1": 3,
+    "substantif_uji": 72,
+    "noise_lolos_ke_tahap2": 8
+  }
+}

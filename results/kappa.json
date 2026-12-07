@@ -1,0 +1,10 @@
+{
+  "n_subset": 300,
+  "anotator_A_vs_B": 0.799,
+  "jenis_A_vs_B": 0.755,
+  "B_mengubah": 324,
+  "uji_terverifikasi": true,
+  "uji_dikoreksi": 13,
+  "uji_n": 657,
+  "llm_vs_final": 0.902
+}

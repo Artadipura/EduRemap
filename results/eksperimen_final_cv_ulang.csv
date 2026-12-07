@@ -1,0 +1,12 @@
+Tahap,Kandidat,Pembagian,cv_f1,sd_ulang,min,max,F1 Konsep,F1 Minta contoh,F1 Prasyarat,F1 Prosedur,F1 Noise,F1 Substantif
+Tahap 2,Ensembel LaBSE-LR + IndoBERT-LR (balanced),"video diacak, 10 ulangan",0.7038,0.0096,0.6859,0.7178,0.7108,0.7494,0.6926,0.6626,,
+Tahap 2,Ensembel LaBSE-LR + IndoBERT-LR (tanpa),"video diacak, 10 ulangan",0.6974,0.0085,0.6798,0.7143,0.694,0.7164,0.6828,0.6966,,
+Tahap 2,"LaBSE+leksikon + LR (C=10, tanpa)","video diacak, 10 ulangan",0.6528,0.0157,0.6234,0.6869,0.6178,0.7169,0.6488,0.6274,,
+Tahap 2,"LaBSE+leksikon + LR (C=10, balanced)","video diacak, 10 ulangan",0.6368,0.0113,0.6141,0.6553,0.605,0.6803,0.6718,0.5902,,
+Tahap 2,"TF-IDF + Logistic Regression (C=10, balanced)","video diacak, 10 ulangan",0.6668,0.0126,0.649,0.6863,0.6109,0.7073,0.6744,0.6747,,
+Tahap 2,"TF-IDF+leksikon(b=0.5) + LR (C=10, balanced)","video diacak, 10 ulangan",0.6832,0.0119,0.6603,0.6968,0.6611,0.7061,0.69,0.6755,,
+Tahap 2,"IndoBERT+leksikon + LR (C=0.1, balanced)","video diacak, 10 ulangan",0.6779,0.0114,0.6563,0.6942,0.6841,0.6952,0.6634,0.6688,,
+Tahap 2,"IndoBERT + LR (C=0.1, balanced)","video diacak, 10 ulangan",0.6682,0.0088,0.6548,0.6866,0.656,0.6889,0.6588,0.6691,,
+Tahap 2,"Ensembel 3 (LaBSE-LR + IndoBERT-LR + TF-IDF-LR, balanced)","video diacak, 10 ulangan",0.7211,0.0114,0.7012,0.7406,0.7301,0.7479,0.7129,0.6936,,
+Tahap 1,TF-IDF + Linear SVM (C=0.1),"video diacak, 10 ulangan",0.9439,0.0027,0.9369,0.9465,,,,,0.9713,0.9164
+Tahap 1,"IndoBERT + Linear SVM (C=0.01, balanced)","video diacak, 10 ulangan",0.9445,0.0017,0.9412,0.9469,,,,,0.9714,0.9175

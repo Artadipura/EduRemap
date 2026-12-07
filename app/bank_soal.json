@@ -1,0 +1,641 @@
+{
+  "meta": {
+    "kategori_diagnosis": [
+      "Konsep",
+      "Prosedur",
+      "Prasyarat"
+    ],
+    "deskripsi": {
+      "Konsep": "Makna limit, keberadaan limit, dan bentuk tak tentu (0/0, ∞/∞, ∞ − ∞).",
+      "Prosedur": "Langkah penyelesaian: pemfaktoran, perkalian sekawan, pembagian pangkat tertinggi.",
+      "Prasyarat": "Operasi aljabar yang dibutuhkan, seperti pemfaktoran dan penyederhanaan pecahan aljabar.",
+      "Minta contoh": "Permintaan contoh tambahan, cara lain, atau penjabaran langkah."
+    },
+    "saran_persiapan": {
+      "Konsep": "Jelaskan bahwa limit melihat nilai f(x) saat x mendekati suatu titik, bukan tepat di titik itu; gunakan tabel nilai dan grafik. Tegaskan bahwa 0/0 adalah tanda untuk menyederhanakan, bukan jawaban akhir.",
+      "Prosedur": "Tunjukkan contoh bertahap untuk pemfaktoran, perkalian sekawan, dan pembagian pangkat tertinggi; jelaskan alasan setiap langkah, bukan hanya urutannya.",
+      "Prasyarat": "Sediakan pemanasan 10 menit tentang pemfaktoran bentuk kuadrat dan kubik serta penyederhanaan pecahan aljabar sebelum masuk ke limit.",
+      "Minta contoh": "Siapkan satu contoh yang lebih sederhana sebelum contoh utama dan satu latihan serupa setelahnya."
+    },
+    "pemantik_subtopik": {
+      "Konsep": {
+        "Bentuk 0/0 dan tak terdefinisi": [
+          "Jika substitusi menghasilkan 0/0, apakah itu berarti nilai limitnya 0, tidak ada, atau belum diketahui?"
+        ],
+        "Limit tak hingga": [
+          "Apa bedanya 'limit di tak hingga' dengan 'hasil limitnya tak hingga'?"
+        ],
+        "Makna limit, limit kiri/kanan": [
+          "Mengapa nilai limit di x = a bisa ada walaupun f(a) tidak terdefinisi?",
+          "Kapan limit kiri dan limit kanan perlu dicek, dan apa artinya jika hasilnya berbeda?"
+        ],
+        "Pembuktian/dasar rumus": [
+          "Dari mana asal rumus lim (x→0) sin x / x = 1? Bisakah kita menebaknya dengan tabel nilai?"
+        ],
+        "_umum": [
+          "Apa arti 'x mendekati 2' jika x tidak pernah benar-benar sama dengan 2?"
+        ]
+      },
+      "Prosedur": {
+        "Perkalian sekawan": [
+          "Mengapa kita mengalikan dengan bentuk sekawan, dan mengapa pembilang serta penyebut dikali bentuk yang sama?"
+        ],
+        "L'Hôpital / turunan": [
+          "Kapan aturan L'Hôpital boleh dipakai, dan mengapa tidak boleh dipakai jika bentuknya bukan 0/0 atau ∞/∞?"
+        ],
+        "Rumus limit trigonometri": [
+          "Bagaimana mengubah soal limit trigonometri supaya bentuknya cocok dengan rumus sin x / x?"
+        ],
+        "Bagi pangkat tertinggi": [
+          "Mengapa pada limit x→∞ kita membagi dengan pangkat tertinggi penyebut, dan apa yang terjadi pada suku 1/x?"
+        ],
+        "Pemfaktoran": [
+          "Setelah difaktorkan, mengapa faktor (x − a) boleh dicoret padahal x mendekati a?"
+        ],
+        "Substitusi": [
+          "Kapan cukup substitusi langsung, dan tanda apa yang menunjukkan kita perlu cara lain?"
+        ],
+        "Cara cepat vs. cara biasa": [
+          "Mengapa cara cepat dan cara biasa bisa memberi hasil berbeda? Langkah mana yang perlu dicek?"
+        ],
+        "Pemisalan / ubah batas limit": [
+          "Jika kita memisalkan x = 1/p, mengapa batas x → ∞ berubah menjadi p → 0?"
+        ],
+        "Cek jawaban latihan": [
+          "Bagaimana cara memeriksa sendiri apakah hasil limit kita benar, misalnya dengan tabel nilai di sekitar titik?"
+        ],
+        "_umum": [
+          "Bagaimana memilih metode (substitusi, faktor, sekawan, pangkat tertinggi) dari bentuk soalnya?"
+        ]
+      },
+      "Prasyarat": {
+        "Aritmetika & tanda (+/−)": [
+          "Mengapa 3 − x boleh ditulis −(x − 3), dan apa akibatnya pada hasil akhir?"
+        ],
+        "Memfaktorkan / bentuk kuadrat": [
+          "Bagaimana memfaktorkan x² − 5x + 6 dan x³ − 8 dengan cepat dan memeriksanya kembali?"
+        ],
+        "Bentuk akar & pecahan": [
+          "Bagaimana menyederhanakan (√a − b)(√a + b) dan pecahan bertingkat tanpa salah tanda?"
+        ],
+        "Nilai & identitas trigonometri": [
+          "Berapa nilai sin, cos, dan tan untuk sudut 0, π/6, π/4, π/3, dan π/2? Bagaimana mengingatnya?"
+        ],
+        "Turunan dasar": [
+          "Bagaimana menurunkan xⁿ dan konstanta, dan mengapa turunan konstanta bernilai 0?"
+        ],
+        "_umum": [
+          "Operasi aljabar apa yang paling sering membuat jawaban limit salah walaupun caranya benar?"
+        ]
+      },
+      "Minta contoh": {
+        "_umum": [
+          "Siapkan satu contoh yang lebih sederhana sebelum contoh utama."
+        ]
+      }
+    },
+    "saran_subtopik": {
+      "Perkalian sekawan": "Tunjukkan mengapa (√a − b)(√a + b) = a − b² menghilangkan akar; tulis langkah pembilang dan penyebut berdampingan.",
+      "L'Hôpital / turunan": "Tegaskan syarat 0/0 atau ∞/∞ sebelum L'Hôpital; ulang turunan dasar sebelumnya.",
+      "Rumus limit trigonometri": "Latih mengubah bentuk soal agar muncul sin(ax)/(ax); sediakan tabel rumus dasar.",
+      "Bagi pangkat tertinggi": "Gunakan tabel nilai x = 10, 100, 1000 untuk menunjukkan suku 1/x menuju 0.",
+      "Pemfaktoran": "Jelaskan alasan pencoretan faktor (x − a) karena x ≠ a; lanjutkan dengan substitusi.",
+      "Substitusi": "Mulai dari substitusi langsung, lalu tunjukkan kapan hasil 0/0 menandakan perlu cara lain.",
+      "Cara cepat vs. cara biasa": "Bandingkan cara cepat dengan cara lengkap pada satu soal dan periksa setiap langkah.",
+      "Pemisalan / ubah batas limit": "Tunjukkan langkah pemisalan dan perubahan batas limit secara eksplisit di papan.",
+      "Cek jawaban latihan": "Sediakan kunci latihan beserta langkahnya agar siswa dapat memeriksa sendiri; ajarkan cek dengan tabel nilai.",
+      "Aritmetika & tanda (+/−)": "Pemanasan 5 menit operasi tanda dan pengeluaran tanda minus dari kurung.",
+      "Memfaktorkan / bentuk kuadrat": "Pemanasan pemfaktoran kuadrat dan selisih kubik sebelum masuk limit.",
+      "Bentuk akar & pecahan": "Ulang perkalian bentuk akar dan penyederhanaan pecahan aljabar.",
+      "Nilai & identitas trigonometri": "Sediakan kartu nilai sudut istimewa dan identitas yang sering dipakai.",
+      "Turunan dasar": "Ulang aturan turunan pangkat sebelum memakai L'Hôpital.",
+      "Bentuk 0/0 dan tak terdefinisi": "Bedakan 0/0 (tak tentu, perlu disederhanakan) dengan k/0 (tidak terdefinisi) dan 0/k = 0.",
+      "Limit tak hingga": "Bedakan limit di tak hingga (x → ∞) dengan limit yang hasilnya tak hingga.",
+      "Makna limit, limit kiri/kanan": "Gunakan grafik dan tabel nilai dari kiri dan kanan titik.",
+      "Pembuktian/dasar rumus": "Tunjukkan bukti visual sin x / x dengan tabel nilai atau lingkaran satuan."
+    },
+    "subtopik_soal": {
+      "K1": "Bentuk 0/0 dan tak terdefinisi",
+      "K2": "Makna limit, limit kiri/kanan",
+      "K3": "Limit tak hingga",
+      "P1": "Perkalian sekawan",
+      "P2": "Pemfaktoran",
+      "P3": "Bagi pangkat tertinggi",
+      "Q1": "Memfaktorkan / bentuk kuadrat",
+      "Q2": "Memfaktorkan / bentuk kuadrat",
+      "TK1": "Pembuktian/dasar rumus",
+      "TK2": "Bentuk 0/0 dan tak terdefinisi",
+      "TP1": "Rumus limit trigonometri",
+      "TP2": "Rumus limit trigonometri",
+      "TQ1": "Nilai & identitas trigonometri",
+      "TQ2": "Nilai & identitas trigonometri",
+      "K4": "Limit tak hingga",
+      "P4": "Bagi pangkat tertinggi",
+      "Q3": "Memfaktorkan / bentuk kuadrat",
+      "Q4": "Bentuk akar & pecahan"
+    },
+    "cakupan_sub_materi": [
+      "Aljabar",
+      "Tak hingga",
+      "Trigonometri"
+    ],
+    "tindakan_kelompok": {
+      "Siap (pengayaan)": "Berikan soal pengayaan: limit tak hingga bentuk akar dan soal kontekstual.",
+      "Belum tahu (ajar ulang dasar)": "Ajar ulang dari makna limit menggunakan tabel nilai dan grafik, lalu latihan bertahap dari soal substitusi langsung.",
+      "Hambatan Konsep": "Diskusikan makna limit dan bentuk tak tentu dengan tabel nilai mendekati titik; bandingkan nilai f(a) dengan nilai limit.",
+      "Hambatan Prosedur": "Latihan bertahap 3 soal untuk pemfaktoran, sekawan, dan pangkat tertinggi; siswa menuliskan alasan setiap langkah.",
+      "Hambatan Prasyarat": "Ulang pemfaktoran dan penyederhanaan pecahan aljabar sebelum kembali ke soal limit.",
+      "Hambatan Ketelitian": "Latihan ketelitian: siswa memeriksa ulang hasil hitungan dan substitusi akhir menggunakan daftar periksa.",
+      "Perlu observasi": "Amati saat latihan berikutnya; hambatan baru muncul sekali sehingga belum dapat dipastikan.",
+      "Data belum cukup": "Terlalu banyak soal yang kosong untuk disimpulkan. Minta siswa melengkapi asesmen atau amati saat latihan berikutnya."
+    }
+  },
+  "soal": [
+    {
+      "id": "K1",
+      "kategori": "Konsep",
+      "sub_materi": "Aljabar",
+      "indikator": "Memaknai bentuk 0/0 hasil substitusi sebagai tanda perlu penyederhanaan, bukan nilai limit.",
+      "teks": "Nilai lim (x→2) (x² − 4)/(x − 2) adalah …",
+      "pilihan": {
+        "A": "tidak ada",
+        "B": "4",
+        "C": "2",
+        "D": "0"
+      },
+      "kunci": "B",
+      "alasan": {
+        "A": "(x² − 4)/(x − 2) disederhanakan menjadi x, sehingga hasilnya 2",
+        "B": "Substitusi x = 2 menghasilkan 0/0, sehingga hasilnya 0",
+        "C": "Pembilang difaktorkan menjadi (x + 2)(x − 2), dicoret dengan (x − 2), sehingga tersisa x + 2 dan hasilnya 4",
+        "D": "Penyebutnya bernilai nol, sehingga limitnya tidak ada"
+      },
+      "kunci_alasan": "C",
+      "tag_alasan": {
+        "A": "Prasyarat",
+        "B": "Konsep",
+        "D": "Konsep"
+      },
+      "pembahasan": "(x² − 4)/(x − 2) = (x + 2)(x − 2)/(x − 2) = x + 2 untuk x ≠ 2, sehingga limitnya 2 + 2 = 4."
+    },
+    {
+      "id": "K2",
+      "kategori": "Konsep",
+      "sub_materi": "Aljabar",
+      "indikator": "Membedakan nilai limit di x = a dengan nilai fungsi f(a).",
+      "teks": "Diketahui f(x) = (x² − 1)/(x − 1). Nilai f(1) tidak terdefinisi. Nilai lim (x→1) f(x) adalah …",
+      "pilihan": {
+        "A": "tidak ada",
+        "B": "1",
+        "C": "0",
+        "D": "2"
+      },
+      "kunci": "D",
+      "alasan": {
+        "A": "Karena x − 1 = 0, pecahan bernilai 0",
+        "B": "(x² − 1)/(x − 1) disederhanakan menjadi x, sehingga hasilnya 1",
+        "C": "Limit hanya ada jika f(1) terdefinisi",
+        "D": "Limit melihat nilai f(x) saat x mendekati 1, bukan tepat di 1; untuk x ≠ 1, f(x) = x + 1 sehingga mendekati 2"
+      },
+      "kunci_alasan": "D",
+      "tag_alasan": {
+        "A": "Konsep",
+        "B": "Prasyarat",
+        "C": "Konsep"
+      },
+      "pembahasan": "Untuk x ≠ 1, f(x) = (x + 1)(x − 1)/(x − 1) = x + 1, sehingga limitnya 2 walaupun f(1) tidak terdefinisi."
+    },
+    {
+      "id": "K3",
+      "kategori": "Konsep",
+      "sub_materi": "Tak hingga",
+      "indikator": "Memaknai limit di tak hingga untuk fungsi rasional berderajat sama.",
+      "teks": "Nilai lim (x→∞) (2x + 1)/(x − 3) adalah …",
+      "pilihan": {
+        "A": "2",
+        "B": "∞",
+        "C": "tidak ada",
+        "D": "−1/3"
+      },
+      "kunci": "A",
+      "alasan": {
+        "A": "Pembilang dan penyebut sama-sama menuju ∞, sehingga hasilnya ∞",
+        "B": "Pembilang dan penyebut dibagi x menjadi (2 + 1/x)/(1 − 3/x), lalu 1/x → 0 sehingga hasilnya 2",
+        "C": "Substitusi x = 0 menghasilkan 1/(−3)",
+        "D": "Bentuk ∞/∞ tidak dapat dihitung, sehingga limitnya tidak ada"
+      },
+      "kunci_alasan": "B",
+      "tag_alasan": {
+        "A": "Konsep",
+        "C": "Prosedur",
+        "D": "Konsep"
+      },
+      "pembahasan": "Bagi pembilang dan penyebut dengan x: (2 + 1/x)/(1 − 3/x) → (2 + 0)/(1 − 0) = 2."
+    },
+    {
+      "id": "P1",
+      "kategori": "Prosedur",
+      "sub_materi": "Aljabar",
+      "indikator": "Menentukan limit bentuk akar dengan perkalian sekawan secara tepat.",
+      "teks": "Nilai lim (x→0) (√(x + 4) − 2)/x adalah …",
+      "pilihan": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1/4",
+        "D": "tidak ada"
+      },
+      "kunci": "C",
+      "alasan": {
+        "A": "Pembilang dan penyebut dikali √(x + 4) + 2 sehingga menjadi 1/(√(x + 4) + 2), lalu hasilnya 1/4",
+        "B": "Setelah dikali sekawan, bentuknya menjadi 1/√(x + 4), sehingga hasilnya 1/2",
+        "C": "√(x + 4) = √x + 2, sehingga bentuknya menjadi √x/x dan limitnya tidak ada",
+        "D": "Substitusi x = 0 menghasilkan 0/0, sehingga hasilnya 0"
+      },
+      "kunci_alasan": "A",
+      "tag_alasan": {
+        "B": "Prosedur",
+        "C": "Prasyarat",
+        "D": "Konsep"
+      },
+      "pembahasan": "Kalikan dengan sekawan: (x + 4 − 4)/(x(√(x + 4) + 2)) = 1/(√(x + 4) + 2) → 1/(2 + 2) = 1/4."
+    },
+    {
+      "id": "P2",
+      "kategori": "Prosedur",
+      "sub_materi": "Aljabar",
+      "indikator": "Menentukan limit fungsi rasional 0/0 dengan pemfaktoran pembilang dan penyebut.",
+      "teks": "Nilai lim (x→3) (x² − 9)/(x² − 5x + 6) adalah …",
+      "pilihan": {
+        "A": "1",
+        "B": "6",
+        "C": "0",
+        "D": "tidak ada"
+      },
+      "kunci": "B",
+      "alasan": {
+        "A": "x² − 9 = (x − 3)², sehingga setelah dicoret menjadi (x − 3)/(x − 2) dan hasilnya 0",
+        "B": "Substitusi x = 3 menghasilkan 0/0, sehingga hasilnya 0",
+        "C": "Pembilang dan penyebut dibagi x², sehingga hasilnya 1/1 = 1",
+        "D": "Difaktorkan menjadi (x − 3)(x + 3)/((x − 2)(x − 3)) = (x + 3)/(x − 2), lalu x = 3 menghasilkan 6"
+      },
+      "kunci_alasan": "D",
+      "tag_alasan": {
+        "A": "Prasyarat",
+        "B": "Konsep",
+        "C": "Prosedur"
+      },
+      "pembahasan": "(x² − 9)/(x² − 5x + 6) = (x − 3)(x + 3)/((x − 2)(x − 3)) = (x + 3)/(x − 2) → 6/1 = 6."
+    },
+    {
+      "id": "P3",
+      "kategori": "Prosedur",
+      "sub_materi": "Tak hingga",
+      "indikator": "Menentukan limit tak hingga bentuk ∞ − ∞ dengan sekawan lalu membagi pangkat tertinggi.",
+      "teks": "Nilai lim (x→∞) (√(x² + 3x) − x) adalah …",
+      "pilihan": {
+        "A": "∞",
+        "B": "0",
+        "C": "3",
+        "D": "3/2"
+      },
+      "kunci": "D",
+      "alasan": {
+        "A": "Bentuk ∞ − ∞ sama dengan 0",
+        "B": "√(x² + 3x) = x + √(3x), sehingga selisihnya √(3x) dan menuju ∞",
+        "C": "Dikali sekawan menjadi 3x/(√(x² + 3x) + x), lalu dibagi x menjadi 3/(√(1 + 3/x) + 1), sehingga hasilnya 3/2",
+        "D": "Dikali sekawan lalu penyebutnya dianggap x saja, sehingga 3x/x = 3"
+      },
+      "kunci_alasan": "C",
+      "tag_alasan": {
+        "A": "Konsep",
+        "B": "Prasyarat",
+        "D": "Prosedur"
+      },
+      "pembahasan": "(√(x² + 3x) − x)·(√(x² + 3x) + x)/(√(x² + 3x) + x) = 3x/(√(x² + 3x) + x) = 3/(√(1 + 3/x) + 1) → 3/2."
+    },
+    {
+      "id": "Q1",
+      "kategori": "Prasyarat",
+      "sub_materi": "Aljabar",
+      "indikator": "Memfaktorkan trinomial kuadrat x² + bx + c dengan benar dalam konteks penyederhanaan limit.",
+      "teks": "Nilai lim (x→−1) (x² + 3x + 2)/(x + 1) adalah …",
+      "pilihan": {
+        "A": "0",
+        "B": "tidak ada",
+        "C": "1",
+        "D": "2"
+      },
+      "kunci": "C",
+      "alasan": {
+        "A": "Penyebutnya bernilai nol, sehingga limitnya tidak ada",
+        "B": "x² + 3x + 2 = (x + 1)(x + 2), dicoret dengan (x + 1), sehingga tersisa x + 2 dan hasilnya 1",
+        "C": "x² + 3x + 2 = (x + 1)(x + 3), sehingga tersisa x + 3 dan hasilnya 2",
+        "D": "Substitusi x = −1 menghasilkan 0/0, sehingga hasilnya 0"
+      },
+      "kunci_alasan": "B",
+      "tag_alasan": {
+        "A": "Konsep",
+        "C": "Prasyarat",
+        "D": "Konsep"
+      },
+      "pembahasan": "x² + 3x + 2 = (x + 1)(x + 2), sehingga bentuknya menjadi x + 2 → −1 + 2 = 1."
+    },
+    {
+      "id": "Q2",
+      "kategori": "Prasyarat",
+      "sub_materi": "Aljabar",
+      "indikator": "Memfaktorkan selisih kubik a³ − b³ dengan benar dalam konteks penyederhanaan limit.",
+      "teks": "Nilai lim (x→2) (x³ − 8)/(x − 2) adalah …",
+      "pilihan": {
+        "A": "12",
+        "B": "4",
+        "C": "8",
+        "D": "0"
+      },
+      "kunci": "A",
+      "alasan": {
+        "A": "x³ − 8 = (x − 2)(x² + 2x + 4), sehingga tersisa x² + 2x + 4 dan hasilnya 12",
+        "B": "x³/x = x², sehingga hasilnya 2² = 4",
+        "C": "Substitusi x = 2 menghasilkan 0/0, sehingga hasilnya 0",
+        "D": "x³ − 8 = (x − 2)(x² + 4), sehingga tersisa x² + 4 dan hasilnya 8"
+      },
+      "kunci_alasan": "A",
+      "tag_alasan": {
+        "B": "Prosedur",
+        "C": "Konsep",
+        "D": "Prasyarat"
+      },
+      "pembahasan": "x³ − 8 = (x − 2)(x² + 2x + 4), sehingga bentuknya menjadi x² + 2x + 4 → 4 + 4 + 4 = 12."
+    },
+    {
+      "id": "TK1",
+      "kategori": "Konsep",
+      "sub_materi": "Trigonometri",
+      "indikator": "Memahami makna lim (x→0) sin x / x = 1 (x dalam radian).",
+      "teks": "Nilai lim (x→0) (sin x)/x, dengan x dalam radian, adalah …",
+      "pilihan": {
+        "A": "0",
+        "B": "tidak ada",
+        "C": "1",
+        "D": "∞"
+      },
+      "kunci": "C",
+      "alasan": {
+        "A": "Penyebutnya bernilai nol, sehingga limitnya tidak ada",
+        "B": "Substitusi x = 0 menghasilkan 0/0, sehingga hasilnya 0",
+        "C": "x dapat dicoret sehingga sin x / x = sin, lalu hasilnya sin 0 = 0",
+        "D": "Untuk x yang sangat dekat 0 (radian), sin x hampir sama dengan x (misalnya sin 0,01 ≈ 0,0099998), sehingga perbandingannya mendekati 1"
+      },
+      "kunci_alasan": "D",
+      "tag_alasan": {
+        "A": "Konsep",
+        "B": "Konsep",
+        "C": "Prasyarat"
+      },
+      "pembahasan": "Tabel nilai: x = 0,1 → 0,9983; x = 0,01 → 0,99998. Nilainya mendekati 1 (rumus dasar limit trigonometri). sin x tidak boleh 'dicoret' dengan x."
+    },
+    {
+      "id": "TK2",
+      "kategori": "Konsep",
+      "sub_materi": "Trigonometri",
+      "indikator": "Membedakan bentuk k/0 (k ≠ 0) dari bentuk tak tentu 0/0 dan memeriksa limit kiri-kanan.",
+      "teks": "Nilai lim (x→0) (cos x)/x adalah …",
+      "pilihan": {
+        "A": "1",
+        "B": "0",
+        "C": "−1",
+        "D": "tidak ada"
+      },
+      "kunci": "D",
+      "alasan": {
+        "A": "Substitusi menghasilkan 1/0; dari kanan nilainya membesar menuju +∞ dan dari kiri menuju −∞, sehingga limitnya tidak ada",
+        "B": "cos 0 = 0, sehingga bentuknya 0/0 dan hasilnya 0",
+        "C": "Bentuk 1/0 sama dengan 0",
+        "D": "Rumus lim (x→0) cos x / x = 1 berlaku seperti sin x / x"
+      },
+      "kunci_alasan": "A",
+      "tag_alasan": {
+        "B": "Prasyarat",
+        "C": "Konsep",
+        "D": "Prosedur"
+      },
+      "pembahasan": "cos x → 1 sedangkan x → 0. Dari kanan hasilnya → +∞, dari kiri → −∞. Limit kiri ≠ limit kanan, jadi limit tidak ada. Bentuk k/0 (k ≠ 0) berbeda dengan 0/0."
+    },
+    {
+      "id": "TP1",
+      "kategori": "Prosedur",
+      "sub_materi": "Trigonometri",
+      "indikator": "Menerapkan rumus dasar limit trigonometri pada bentuk sin(ax)/(bx).",
+      "teks": "Nilai lim (x→0) sin(3x)/(2x) adalah …",
+      "pilihan": {
+        "A": "3/2",
+        "B": "1",
+        "C": "2/3",
+        "D": "0"
+      },
+      "kunci": "A",
+      "alasan": {
+        "A": "sin(3x) = 3 sin x, sehingga bentuknya (3/2)·(sin x / x) dan hasilnya 3/2",
+        "B": "Ditulis (3/2)·sin(3x)/(3x); karena sin(3x)/(3x) → 1, hasilnya 3/2",
+        "C": "Memakai rumus sin(ax)/(bx) = b/a, sehingga hasilnya 2/3",
+        "D": "Substitusi x = 0 menghasilkan 0/0, sehingga hasilnya 0"
+      },
+      "kunci_alasan": "B",
+      "tag_alasan": {
+        "A": "Prasyarat",
+        "C": "Prosedur",
+        "D": "Konsep"
+      },
+      "pembahasan": "sin(3x)/(2x) = (3/2)·sin(3x)/(3x) → (3/2)·1 = 3/2. Catatan: sin 3x ≠ 3 sin x, sehingga alasan itu salah walaupun jawabannya kebetulan sama."
+    },
+    {
+      "id": "TP2",
+      "kategori": "Prosedur",
+      "sub_materi": "Trigonometri",
+      "indikator": "Menggunakan identitas 1 − cos 2x = 2 sin² x untuk menyelesaikan limit trigonometri.",
+      "teks": "Nilai lim (x→0) (1 − cos 2x)/x² adalah …",
+      "pilihan": {
+        "A": "4",
+        "B": "2",
+        "C": "0",
+        "D": "1"
+      },
+      "kunci": "B",
+      "alasan": {
+        "A": "Substitusi x = 0 menghasilkan 0/0, sehingga hasilnya 0",
+        "B": "Rumus sin(ax)/x → a dipakai langsung pada 1 − cos 2x, sehingga hasilnya 2² = 4",
+        "C": "1 − cos 2x = 2 sin² x, sehingga bentuknya 2·(sin x / x)² dan hasilnya 2",
+        "D": "1 − cos 2x = sin² x, sehingga bentuknya (sin x / x)² dan hasilnya 1"
+      },
+      "kunci_alasan": "C",
+      "tag_alasan": {
+        "A": "Konsep",
+        "B": "Prosedur",
+        "D": "Prasyarat"
+      },
+      "pembahasan": "1 − cos 2x = 2 sin² x, sehingga (1 − cos 2x)/x² = 2·(sin x / x)² → 2·1² = 2."
+    },
+    {
+      "id": "TQ1",
+      "kategori": "Prasyarat",
+      "sub_materi": "Trigonometri",
+      "indikator": "Menentukan nilai fungsi trigonometri sudut istimewa dalam radian.",
+      "teks": "Nilai cos(π/3) adalah …",
+      "pilihan": {
+        "A": "√3/2",
+        "B": "√2/2",
+        "C": "1/2",
+        "D": "1"
+      },
+      "kunci": "C",
+      "alasan": {
+        "A": "π/3 radian = 60°, dan cos 60° = √3/2",
+        "B": "π/3 radian = 45°, sehingga nilainya √2/2",
+        "C": "π dianggap 3, sehingga π/3 = 1 dan nilai cosinusnya 1",
+        "D": "π/3 radian = 60°, dan cos 60° = 1/2"
+      },
+      "kunci_alasan": "D",
+      "tag_alasan": {
+        "A": "Prasyarat",
+        "B": "Prasyarat",
+        "C": "Prasyarat"
+      },
+      "pembahasan": "π radian = 180°, sehingga π/3 = 60° dan cos 60° = 1/2 (√3/2 adalah nilai sin 60°)."
+    },
+    {
+      "id": "TQ2",
+      "kategori": "Prasyarat",
+      "sub_materi": "Trigonometri",
+      "indikator": "Menggunakan identitas sudut rangkap cos 2x.",
+      "teks": "Bentuk lain dari 1 − cos 2x adalah …",
+      "pilihan": {
+        "A": "sin² x",
+        "B": "1 − 2 cos x",
+        "C": "2 cos² x",
+        "D": "2 sin² x"
+      },
+      "kunci": "D",
+      "alasan": {
+        "A": "cos 2x = 1 − 2 sin² x, sehingga 1 − cos 2x = 2 sin² x",
+        "B": "cos 2x = 1 − 2 cos² x, sehingga 1 − cos 2x = 2 cos² x",
+        "C": "cos 2x = 2 cos x, sehingga 1 − cos 2x = 1 − 2 cos x",
+        "D": "cos 2x = 1 − sin² x, sehingga 1 − cos 2x = sin² x"
+      },
+      "kunci_alasan": "A",
+      "tag_alasan": {
+        "B": "Prasyarat",
+        "C": "Prasyarat",
+        "D": "Prasyarat"
+      },
+      "pembahasan": "Identitas sudut rangkap: cos 2x = 1 − 2 sin² x, sehingga 1 − cos 2x = 2 sin² x."
+    },
+    {
+      "id": "K4",
+      "kategori": "Konsep",
+      "sub_materi": "Tak hingga",
+      "indikator": "Memaknai limit tak hingga ketika derajat pembilang lebih besar daripada penyebut.",
+      "teks": "Nilai lim (x→∞) (x² + 1)/x adalah …",
+      "pilihan": {
+        "A": "∞",
+        "B": "2",
+        "C": "1",
+        "D": "0"
+      },
+      "kunci": "A",
+      "alasan": {
+        "A": "Bentuk ∞/∞ selalu bernilai 1",
+        "B": "Derajat pembilang lebih besar daripada penyebut; (x² + 1)/x = x + 1/x membesar tanpa batas",
+        "C": "(x² + 1)/x disederhanakan menjadi x + 1, lalu x → ∞ dianggap bernilai 1 + 1 = 2",
+        "D": "Dibagi x² menjadi (1 + 1/x²)/(1/x); karena 1/x → 0, pembilangnya dianggap 0 sehingga hasilnya 0"
+      },
+      "kunci_alasan": "B",
+      "tag_alasan": {
+        "A": "Konsep",
+        "C": "Prasyarat",
+        "D": "Prosedur"
+      },
+      "pembahasan": "(x² + 1)/x = x + 1/x. Saat x → ∞, x membesar tanpa batas dan 1/x → 0, sehingga limitnya ∞ (limit tak hingga)."
+    },
+    {
+      "id": "P4",
+      "kategori": "Prosedur",
+      "sub_materi": "Tak hingga",
+      "indikator": "Menentukan limit di tak hingga fungsi rasional dengan membagi pangkat tertinggi penyebut.",
+      "teks": "Nilai lim (x→∞) (3x² − x + 2)/(2x² + 5) adalah …",
+      "pilihan": {
+        "A": "2/5",
+        "B": "0",
+        "C": "∞",
+        "D": "3/2"
+      },
+      "kunci": "D",
+      "alasan": {
+        "A": "Bentuk ∞/∞ tidak dapat dihitung, sehingga hasilnya 0",
+        "B": "Dibagi x² menjadi (3 − 1/x + 2/x²)/(2 + 5/x²); suku 1/x dan 1/x² → 0 sehingga hasilnya 3/2",
+        "C": "Yang menentukan adalah konstanta: 2/5",
+        "D": "Dibagi x saja menjadi (3x − 1 + 2/x)/(2x + 5/x), sehingga hasilnya ∞"
+      },
+      "kunci_alasan": "B",
+      "tag_alasan": {
+        "A": "Konsep",
+        "C": "Prasyarat",
+        "D": "Prosedur"
+      },
+      "pembahasan": "Bagi pembilang dan penyebut dengan x²: (3 − 1/x + 2/x²)/(2 + 5/x²) → 3/2."
+    },
+    {
+      "id": "Q3",
+      "kategori": "Prasyarat",
+      "sub_materi": "Tak hingga",
+      "indikator": "Membagi suku-suku polinom dengan xⁿ (operasi aljabar pangkat).",
+      "teks": "Untuk x ≠ 0, bentuk (3x² + 2x)/x² sama dengan …",
+      "pilihan": {
+        "A": "3 + 2/x",
+        "B": "3 + 2x",
+        "C": "3x + 2",
+        "D": "5"
+      },
+      "kunci": "A",
+      "alasan": {
+        "A": "Koefisien dijumlahkan: 3 + 2 = 5",
+        "B": "x² dicoret satu kali dengan x sehingga tersisa 3x + 2",
+        "C": "Setiap suku dibagi x²: 3x²/x² + 2x/x² = 3 + 2/x",
+        "D": "Hanya suku pertama yang dibagi x², suku 2x tetap"
+      },
+      "kunci_alasan": "C",
+      "tag_alasan": {
+        "A": "Prasyarat",
+        "B": "Prasyarat",
+        "D": "Prasyarat"
+      },
+      "pembahasan": "(3x² + 2x)/x² = 3x²/x² + 2x/x² = 3 + 2/x."
+    },
+    {
+      "id": "Q4",
+      "kategori": "Prasyarat",
+      "sub_materi": "Tak hingga",
+      "indikator": "Mengalikan bentuk sekawan (a − b)(a + b) = a² − b² pada bentuk akar.",
+      "teks": "Hasil dari (√(x² + 3x) − x)(√(x² + 3x) + x) adalah …",
+      "pilihan": {
+        "A": "3x + 2x²",
+        "B": "3x",
+        "C": "3x − 2x²",
+        "D": "x² + 3x"
+      },
+      "kunci": "B",
+      "alasan": {
+        "A": "Akar dan kuadrat saling menghapus sehingga tersisa x² + 3x",
+        "B": "(a − b)(a + b) = a² + b², sehingga (x² + 3x) + x² = 2x² + 3x",
+        "C": "(a − b)(a + b) = a² − 2ab + b² sehingga muncul suku −2x²",
+        "D": "(a − b)(a + b) = a² − b², sehingga (x² + 3x) − x² = 3x"
+      },
+      "kunci_alasan": "D",
+      "tag_alasan": {
+        "A": "Prasyarat",
+        "B": "Prasyarat",
+        "C": "Prasyarat"
+      },
+      "pembahasan": "(√(x² + 3x))² − x² = x² + 3x − x² = 3x."
+    }
+  ]
+}

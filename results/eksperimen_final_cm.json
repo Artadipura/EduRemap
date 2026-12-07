@@ -1,0 +1,880 @@
+{
+ "Tahap 1 | TF-IDF + Naive Bayes (\u03b1=1)": {
+  "kelas": [
+   "Noise",
+   "Substantif"
+  ],
+  "matriks": [
+   [
+    2233,
+    116
+   ],
+   [
+    65,
+    733
+   ]
+  ]
+ },
+ "Tahap 1 | TF-IDF + Logistic Regression (C=5)": {
+  "kelas": [
+   "Noise",
+   "Substantif"
+  ],
+  "matriks": [
+   [
+    2280,
+    69
+   ],
+   [
+    67,
+    731
+   ]
+  ]
+ },
+ "Tahap 1 | TF-IDF + Linear SVM (C=0.1)": {
+  "kelas": [
+   "Noise",
+   "Substantif"
+  ],
+  "matriks": [
+   [
+    2277,
+    72
+   ],
+   [
+    57,
+    741
+   ]
+  ]
+ },
+ "Tahap 1 | LaBSE+leksikon + LR (C=10, balanced)": {
+  "kelas": [
+   "Noise",
+   "Substantif"
+  ],
+  "matriks": [
+   [
+    2261,
+    88
+   ],
+   [
+    67,
+    731
+   ]
+  ]
+ },
+ "Tahap 1 | IndoBERT + Linear SVM (C=0.01, balanced)": {
+  "kelas": [
+   "Noise",
+   "Substantif"
+  ],
+  "matriks": [
+   [
+    2273,
+    76
+   ],
+   [
+    56,
+    742
+   ]
+  ]
+ },
+ "Tahap 1 | IndoBERT + LR (C=0.1, balanced)": {
+  "kelas": [
+   "Noise",
+   "Substantif"
+  ],
+  "matriks": [
+   [
+    2270,
+    79
+   ],
+   [
+    58,
+    740
+   ]
+  ]
+ },
+ "Tahap 2 | TF-IDF + Naive Bayes (\u03b1=0.1)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    65,
+    2,
+    7,
+    35
+   ],
+   [
+    5,
+    33,
+    6,
+    9
+   ],
+   [
+    8,
+    5,
+    163,
+    87
+   ],
+   [
+    15,
+    4,
+    86,
+    268
+   ]
+  ]
+ },
+ "Tahap 2 | TF-IDF + Logistic Regression (C=10, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    64,
+    2,
+    11,
+    32
+   ],
+   [
+    3,
+    38,
+    2,
+    10
+   ],
+   [
+    3,
+    8,
+    185,
+    67
+   ],
+   [
+    26,
+    2,
+    100,
+    245
+   ]
+  ]
+ },
+ "Tahap 2 | TF-IDF+leksikon(b=3) + Complement NB (\u03b1=0.3)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    75,
+    5,
+    8,
+    21
+   ],
+   [
+    3,
+    42,
+    2,
+    6
+   ],
+   [
+    8,
+    13,
+    160,
+    82
+   ],
+   [
+    33,
+    19,
+    88,
+    233
+   ]
+  ]
+ },
+ "Tahap 2 | TF-IDF+leksikon(b=0.5) + LR (C=10, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    69,
+    3,
+    10,
+    27
+   ],
+   [
+    3,
+    37,
+    2,
+    11
+   ],
+   [
+    3,
+    6,
+    191,
+    63
+   ],
+   [
+    25,
+    9,
+    98,
+    241
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + Linear SVM (C=0.01, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    71,
+    1,
+    15,
+    22
+   ],
+   [
+    3,
+    34,
+    4,
+    12
+   ],
+   [
+    10,
+    10,
+    178,
+    65
+   ],
+   [
+    19,
+    10,
+    95,
+    249
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+leksikon + LR (C=3, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    79,
+    2,
+    9,
+    19
+   ],
+   [
+    2,
+    43,
+    3,
+    5
+   ],
+   [
+    10,
+    8,
+    195,
+    50
+   ],
+   [
+    59,
+    20,
+    98,
+    196
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+leksikon + LR (C=10, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    76,
+    2,
+    9,
+    22
+   ],
+   [
+    2,
+    41,
+    5,
+    5
+   ],
+   [
+    10,
+    6,
+    199,
+    48
+   ],
+   [
+    58,
+    17,
+    94,
+    204
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+leksikon + LR (C=30, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    71,
+    3,
+    9,
+    26
+   ],
+   [
+    2,
+    39,
+    5,
+    7
+   ],
+   [
+    11,
+    7,
+    195,
+    50
+   ],
+   [
+    47,
+    15,
+    89,
+    222
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + LR (C=0.03, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    77,
+    1,
+    13,
+    18
+   ],
+   [
+    3,
+    37,
+    3,
+    10
+   ],
+   [
+    12,
+    11,
+    180,
+    60
+   ],
+   [
+    36,
+    11,
+    103,
+    223
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + LR (C=0.1, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    73,
+    1,
+    15,
+    20
+   ],
+   [
+    4,
+    35,
+    4,
+    10
+   ],
+   [
+    12,
+    11,
+    184,
+    56
+   ],
+   [
+    30,
+    9,
+    92,
+    242
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + LR (C=0.3, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    69,
+    1,
+    15,
+    24
+   ],
+   [
+    3,
+    32,
+    8,
+    10
+   ],
+   [
+    12,
+    12,
+    180,
+    59
+   ],
+   [
+    29,
+    9,
+    92,
+    243
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT+leksikon + LR (C=0.1, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    77,
+    1,
+    13,
+    18
+   ],
+   [
+    4,
+    35,
+    4,
+    10
+   ],
+   [
+    11,
+    11,
+    184,
+    57
+   ],
+   [
+    30,
+    9,
+    95,
+    239
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+IndoBERT+leksikon + LR (C=0.3, balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    75,
+    1,
+    13,
+    20
+   ],
+   [
+    4,
+    33,
+    7,
+    9
+   ],
+   [
+    11,
+    11,
+    181,
+    60
+   ],
+   [
+    27,
+    9,
+    96,
+    241
+   ]
+  ]
+ },
+ "Tahap 2 | Ensembel LaBSE-LR + IndoBERT-LR (balanced)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    85,
+    0,
+    6,
+    18
+   ],
+   [
+    3,
+    42,
+    3,
+    5
+   ],
+   [
+    6,
+    8,
+    198,
+    51
+   ],
+   [
+    36,
+    7,
+    99,
+    231
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+leksikon + LR (C=3, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    62,
+    0,
+    8,
+    39
+   ],
+   [
+    2,
+    35,
+    4,
+    12
+   ],
+   [
+    4,
+    1,
+    187,
+    71
+   ],
+   [
+    23,
+    6,
+    96,
+    248
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+leksikon + LR (C=10, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    63,
+    1,
+    8,
+    37
+   ],
+   [
+    2,
+    37,
+    6,
+    8
+   ],
+   [
+    4,
+    3,
+    194,
+    62
+   ],
+   [
+    28,
+    7,
+    90,
+    248
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+leksikon + LR (C=30, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    65,
+    1,
+    9,
+    34
+   ],
+   [
+    2,
+    36,
+    7,
+    8
+   ],
+   [
+    7,
+    1,
+    190,
+    65
+   ],
+   [
+    29,
+    10,
+    85,
+    249
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + LR (C=0.03, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    65,
+    0,
+    14,
+    30
+   ],
+   [
+    2,
+    27,
+    9,
+    15
+   ],
+   [
+    3,
+    7,
+    175,
+    78
+   ],
+   [
+    15,
+    3,
+    89,
+    266
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + LR (C=0.1, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    66,
+    0,
+    14,
+    29
+   ],
+   [
+    3,
+    28,
+    8,
+    14
+   ],
+   [
+    5,
+    7,
+    178,
+    73
+   ],
+   [
+    17,
+    5,
+    85,
+    266
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT + LR (C=0.3, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    64,
+    0,
+    15,
+    30
+   ],
+   [
+    3,
+    28,
+    9,
+    13
+   ],
+   [
+    7,
+    8,
+    177,
+    71
+   ],
+   [
+    16,
+    5,
+    85,
+    267
+   ]
+  ]
+ },
+ "Tahap 2 | IndoBERT+leksikon + LR (C=0.1, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    67,
+    0,
+    12,
+    30
+   ],
+   [
+    3,
+    28,
+    8,
+    14
+   ],
+   [
+    3,
+    7,
+    177,
+    76
+   ],
+   [
+    16,
+    3,
+    90,
+    264
+   ]
+  ]
+ },
+ "Tahap 2 | LaBSE+IndoBERT+leksikon + LR (C=0.3, tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    67,
+    0,
+    12,
+    30
+   ],
+   [
+    3,
+    28,
+    9,
+    13
+   ],
+   [
+    5,
+    8,
+    176,
+    74
+   ],
+   [
+    18,
+    5,
+    90,
+    260
+   ]
+  ]
+ },
+ "Tahap 2 | Ensembel LaBSE-LR + IndoBERT-LR (tanpa)": {
+  "kelas": [
+   "Konsep",
+   "Minta contoh",
+   "Prasyarat",
+   "Prosedur"
+  ],
+  "matriks": [
+   [
+    71,
+    0,
+    8,
+    30
+   ],
+   [
+    3,
+    31,
+    6,
+    13
+   ],
+   [
+    2,
+    4,
+    190,
+    67
+   ],
+   [
+    14,
+    4,
+    86,
+    269
+   ]
+  ]
+ }
+}

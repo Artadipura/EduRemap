@@ -1,0 +1,18 @@
+Folder model lokal (opsional)
+
+Aplikasi tetap berjalan tanpa folder ini, karena prediksi seluruh korpus sudah tersimpan di app/predictions.csv.
+Folder ini diperlukan untuk:
+  - menjalankan ulang notebook 03 tanpa koneksi internet, dan
+  - fitur "Uji langsung" pada menu 5 bila model terpilih memakai embedding.
+
+Berkas model diletakkan langsung di dalam folder berikut (bukan di subfolder tambahan), dengan nama berkas asli
+(misalnya config.json, bukan config.json.txt):
+
+  model/labse/             salinan sentence-transformers/LaBSE (kandidat LaBSE + leksikon), yaitu seluruh berkas
+                           dari huggingface.co/sentence-transformers/LaBSE (tab Files), termasuk folder 1_Pooling/,
+                           2_Dense/, dan modules.json
+  model/indobert-base-p1/  config.json, vocab.txt, tokenizer_config.json, special_tokens_map.json,
+                           pytorch_model.bin atau model.safetensors (indobenchmark/indobert-base-p1)
+  model/sentimen/          config.json, vocab.json, merges.txt, tokenizer.json, tokenizer_config.json,
+                           special_tokens_map.json, model.safetensors
+                           (w11wo/indonesian-roberta-base-sentiment-classifier)

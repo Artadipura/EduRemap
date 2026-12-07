@@ -96,8 +96,8 @@ def ringkasan_persiapan(peta, contoh, pemantik, meta, materi="Limit Fungsi", sub
                     p.add_run(f" Fokus utama ({utama}): {meta['saran_subtopik'][utama]}")
     d.add_paragraph("Catatan: hambatan di atas berasal dari komentar publik video pembelajaran dan jenis hambatannya "
                     "diprediksi model (prediksi awal, belum tentu benar untuk setiap komentar), sehingga berupa dugaan. "
-                    "Contoh ungkapan dipilih otomatis; periksa dulu sebelum dikutip. Pastikan pada siswa Anda dengan "
-                    "asesmen diagnostik four-tier dari menu Buat Asesmen.")
+                    "Contoh ungkapan dipilih otomatis dan perlu diperiksa sebelum dikutip. Dugaan ini dikonfirmasi pada siswa "
+                    "dengan asesmen diagnostik four-tier dari menu Buat Asesmen.")
     return _bytes(d)
 
 
@@ -135,8 +135,8 @@ def kunci_panduan(soal_terpilih, meta):
                     "disimpulkan; (2) semua soal yang dijawab berstatus Paham → “Siap (pengayaan)”; (3) “Belum tahu” pada ≥ "
                     "separuh soal → ajar ulang dasar; (4) hambatan ditetapkan jika tag yang sama muncul minimal dua kali; jika "
                     "hanya sekali, siswa berstatus “Perlu observasi”. Satu jawaban salah tidak pernah dijadikan kesimpulan "
-                    "penyebab kesulitan. Hasil ini membantu, bukan menggantikan, pertimbangan guru. Cara termudah: salin "
-                    "jawaban siswa ke template Excel lalu unggah ke aplikasi.")
+                    "penyebab kesulitan. Hasil ini membantu, bukan menggantikan, pertimbangan guru. Jawaban siswa disalin ke "
+                    "template Excel lalu diunggah ke aplikasi.")
     d.add_heading("3. Pembahasan", level=2)
     for i, s in enumerate(soal_terpilih, 1):
         p = d.add_paragraph()

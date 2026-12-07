@@ -1,4 +1,4 @@
-"""Analisis data uji SETELAH model final ditetapkan (tidak dipakai untuk memilih model).
+"""Analisis data uji setelah model final ditetapkan (tidak dipakai untuk memilih model).
 
 1. Sensitivitas label uji: skor model final dengan label uji hasil koreksi tim vs. label LLM sebelum koreksi.
 2. Pengaruh kelas sangat kecil: macro-F1 Tahap 2 tanpa kelas Minta contoh (uji hanya 2 komentar).

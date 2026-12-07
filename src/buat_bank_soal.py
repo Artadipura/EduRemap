@@ -2,8 +2,8 @@
 
 Setiap soal ditulis dalam bentuk daftar (teks, peran). Peran "kunci" menandai jawaban/alasan benar;
 peran lain pada alasan adalah tag hambatan. Huruf A-D lalu diberikan sesuai urutan
-`susunan` agar kunci tidak selalu di huruf yang sama. Seluruh nilai limit sudah dicek dengan sympy
-(lihat tests/test_bank_soal.py).
+`susunan` agar kunci tidak selalu di huruf yang sama. Seluruh nilai limit dicek dengan sympy
+di tests/test_inti.py.
 """
 import json
 from pathlib import Path

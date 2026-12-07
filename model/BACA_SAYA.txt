@@ -1,11 +1,12 @@
 Folder model lokal (opsional)
 
-Aplikasi tetap berjalan tanpa folder ini, karena prediksi seluruh korpus sudah tersimpan di app/predictions.csv.
-Folder ini diperlukan untuk:
+Aplikasi berjalan tanpa folder ini karena prediksi komentar sudah tersimpan (app/predictions.csv, atau
+app/contoh_data.csv di repo publik). Folder ini dipakai untuk:
   - menjalankan ulang notebook 03 tanpa koneksi internet, dan
-  - fitur "Uji langsung" pada menu 5 bila model terpilih memakai embedding.
+  - fitur "Uji langsung" di menu 5, karena model terpilih memakai embedding.
+Tanpa folder ini, model diunduh dari Hugging Face. Checkpoint tidak ikut di repo karena ukurannya besar.
 
-Berkas model diletakkan langsung di dalam folder berikut (bukan di subfolder tambahan), dengan nama berkas asli
+Berkas model diletakkan langsung di folder berikut (tanpa subfolder tambahan) dengan nama berkas asli
 (misalnya config.json, bukan config.json.txt):
 
   model/labse/             salinan sentence-transformers/LaBSE (kandidat LaBSE + leksikon), yaitu seluruh berkas

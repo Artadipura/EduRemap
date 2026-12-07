@@ -121,7 +121,7 @@ def pilot_komentar(ids, api_key, n=100):
     """Cek cepat kualitas komentar: ambil <= n komentar teratas per video (1 unit kuota per video),
     lalu hitung berapa yang memuat ciri pertanyaan/kebingungan (kata kunci baseline Tahap 1).
 
-    Ini hanya PERKIRAAN untuk memilih video, bukan label penelitian.
+    Hasilnya hanya perkiraan untuk memilih video, bukan label penelitian.
     """
     from eduremap_ml import KUNCI_T1, bersih
     rows = []

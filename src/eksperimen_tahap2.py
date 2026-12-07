@@ -1,4 +1,4 @@
-"""Eksperimen pemilihan pendekatan Tahap 2 (jenis hambatan) – HANYA data latih, validasi silang berkelompok per video.
+"""Eksperimen pemilihan pendekatan Tahap 2 (jenis hambatan): hanya data latih, validasi silang berkelompok per video.
 
 Data uji tidak disentuh di sini. Skrip ini mendokumentasikan semua kandidat yang dicoba saat revisi, termasuk yang
 tidak dipilih, agar pemilihan dapat diperiksa ulang.

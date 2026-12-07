@@ -1,11 +1,11 @@
-"""Eksperimen pemilihan model Tahap 1 dan Tahap 2 – HANYA data latih, CV berkelompok per video, beberapa seed.
+"""Eksperimen pemilihan model Tahap 1 dan Tahap 2: hanya data latih, CV berkelompok per video, beberapa seed.
 
 Protokol:
 - Data: data/label/label_final.csv (label final hasil pemeriksaan tim), split dari data/pembagian_video.json.
 - StratifiedGroupKFold 5 lipatan per video_id, seed 0–4 (pemilihan) dan 10–19 (konfirmasi kandidat teratas).
 - TF-IDF dan pengklasifikasi di-fit di lipatan latih saja. Embedding LaBSE/IndoBERT adalah model beku (tidak belajar dari
   data ini) sehingga boleh dihitung sekali untuk semua teks; fitur leksikon tidak belajar.
-- Data uji TIDAK dipakai di skrip ini.
+- Data uji tidak dipakai di skrip ini.
 
 Jalankan dari folder proyek:  python src/eksperimen_final.py
 Keluaran: results/eksperimen_final_cv.csv (semua kandidat), results/eksperimen_final_cm.json

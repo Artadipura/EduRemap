@@ -1,4 +1,4 @@
-"""Komentar sintetis untuk pengujian kode dan data contoh aplikasi. BUKAN data penelitian."""
+"""Komentar sintetis untuk pengujian kode dan data contoh aplikasi, bukan data penelitian."""
 import numpy as np
 import pandas as pd
 

@@ -1,8 +1,8 @@
 """Uji ujung-ke-ujung tiga notebook dengan API YouTube tiruan dan keluaran LLM tiruan.
 
-Jalankan dari folder kit:  python tests/test_notebook_e2e.py           (lengkap, mengunduh IndoBERT & model sentimen)
-                           python tests/test_notebook_e2e.py --cepat   (tanpa IndoBERT & sentimen)
-Seluruh proses berjalan di salinan sementara folder kit; folder asli tidak diubah.
+Dijalankan dari folder proyek:  python tests/test_notebook_e2e.py           (lengkap, mengunduh IndoBERT & model sentimen)
+                                python tests/test_notebook_e2e.py --cepat   (tanpa IndoBERT & sentimen)
+Seluruh proses berjalan di salinan sementara folder proyek; folder asli tidak diubah.
 """
 import json
 import random

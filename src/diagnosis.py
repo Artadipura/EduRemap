@@ -1,6 +1,6 @@
 """Diagnosis four-tier berbasis aturan (tanpa machine learning).
 
-Aturan per soal (Lampiran B dokumen):
+Aturan per soal (sama dengan tabel di docs/PANDUAN_GURU.md):
   jawaban benar + alasan benar + yakin keduanya  -> Paham
   jawaban benar + alasan benar + ada yang tidak  -> Paham, belum yakin
   jawaban benar + alasan salah                   -> Benar kebetulan  (tag = tag alasan)

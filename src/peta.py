@@ -1,7 +1,7 @@
 """Pengayaan output peta hambatan: sub-materi video, sub-topik komentar, dan contoh komentar yang mandiri.
 
 Semuanya aturan sederhana di atas prediksi model yang sudah ada (tanpa label atau model baru):
-- sub-materi ditentukan dari JUDUL video (bukan komentar), sehingga andal;
+- sub-materi ditentukan dari judul video (bukan komentar), sehingga andal;
 - sub-topik ditentukan dari kata kunci di komentar yang sudah diprediksi masuk suatu kategori;
 - komentar "mandiri" adalah komentar yang bisa dipahami tanpa menonton video (tanpa "nomor", "menit",
   atau timestamp), sehingga layak ditampilkan sebagai contoh kepada guru.

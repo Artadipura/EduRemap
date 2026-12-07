@@ -85,7 +85,7 @@ def tulis(root, metrics, alur, h1, h2, kb1, kb2, tabel_konsistensi, tabel_subtop
     if "Sub-materi" in tabel_konsistensi.columns:
         _df(d, tabel_konsistensi[["Sub-materi", "Video", "Komentar hambatan"]])
     uji = [f"{v} ({kanal.get(v, '?')})" for v in pv["uji"]]
-    _p(d, "Data dipisah per VIDEO (komentar dari video yang sama tidak pernah berada di data latih dan uji sekaligus). "
+    _p(d, "Data dipisah per video (komentar dari video yang sama tidak pernah berada di data latih dan uji sekaligus). "
           f"Video uji ({len(pv['uji'])}): " + "; ".join(uji) + ".")
     kl = set(kanal.get(v) for v in pv["latih"]) & set(kanal.get(v) for v in pv["uji"])
     _p(d, "Kanal video uji tidak ada di data latih." if not kl else
@@ -121,7 +121,7 @@ def tulis(root, metrics, alur, h1, h2, kb1, kb2, tabel_konsistensi, tabel_subtop
         "IndoBERT (indobenchmark/indobert-base-p1, rata-rata token) dan LaBSE (sentence-transformers/LaBSE).",
         "Pengklasifikasi: Naive Bayes, Complement NB, Linear SVM, Logistic Regression (class_weight = balanced), serta untuk "
         "Tahap 2 ensembel lunak (rata-rata probabilitas) LaBSE+leksikon LR, IndoBERT LR, dan TF-IDF LR. Hyperparameter "
-        "dipilih dengan GridSearchCV 5-fold yang DIKELOMPOKKAN PER VIDEO (StratifiedGroupKFold) pada data latih, sehingga komentar "
+        "dipilih dengan GridSearchCV 5-fold yang dikelompokkan per video (StratifiedGroupKFold) pada data latih, sehingga komentar "
         "dari video yang sama tidak berada di lipatan latih dan validasi sekaligus; model terbaik dipilih dari macro-F1 validasi "
         "silang tersebut, bukan dari data uji.",
         "Fitur leksikon (revisi): jumlah kemunculan istilah yang diturunkan dari definisi kategori di pedoman anotasi (misalnya "

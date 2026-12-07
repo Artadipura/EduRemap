@@ -1,4 +1,4 @@
-"""Acceptance test model final: pemuatan, urutan kelas, input kosong, alur Tahap 1 → Tahap 2, reproduksi metrik uji."""
+"""Uji penerimaan model final: pemuatan, urutan kelas, input kosong, alur Tahap 1 → Tahap 2, reproduksi metrik uji."""
 import json
 import sys
 from pathlib import Path

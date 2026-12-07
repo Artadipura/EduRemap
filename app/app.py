@@ -1,4 +1,4 @@
-"""EduRemap – aplikasi demo untuk guru (jalankan: streamlit run app/app.py)."""
+"""Aplikasi Streamlit EduRemap untuk guru: peta hambatan, asesmen four-tier, diagnosis kelas, dan tindak lanjut."""
 import json
 import re
 import sys
@@ -27,7 +27,7 @@ BIRU, ORANYE, ABU = "#2E6DB4", "#D98C2B", "#555555"
 @st.cache_data
 def muat_data():
     bank, by_id = muat_bank(APP / "bank_soal.json")
-    # predictions.csv (prediksi korpus asli) tidak dipublikasikan; tanpa berkas itu aplikasi memakai contoh_data.csv.
+    # predictions.csv berisi komentar asli dan tidak dipublikasikan, jadi repo publik memakai contoh_data.csv.
     sumber = APP / "predictions.csv"
     if not sumber.exists():
         sumber = APP / "contoh_data.csv"
@@ -105,7 +105,7 @@ if menu.startswith("1"):
     f2 = metrik.get("tahap2", {}).get(metrik.get("terbaik", {}).get("tahap2", ""), {}).get("macro_f1")
     st.caption("Penyaringan komentar (Tahap 1) cukup andal; jenis hambatan (Tahap 2) adalah **prediksi awal**"
                + (f" (macro-F1 uji {f2:.2f})" if isinstance(f2, (int, float)) else "")
-               + ", jadi baca peta ini sebagai petunjuk umum, bukan label pasti per komentar.")
+               + ". Peta ini menunjukkan pola umum, bukan label pasti per komentar.")
     st.subheader("1 · Prioritas hambatan")
     st.altair_chart(grafik_batang(peta, "Jumlah komentar"), width="stretch")
     if "tahap2_jelas" in pred.columns:
@@ -186,7 +186,7 @@ if menu.startswith("1"):
         j = metrik.get("jsd", {})
         st.caption(f"Tanpa penyaringan (kata kunci mentah) JSD = {j.get('Kata kunci mentah', '–')}; dengan alur dua tahap "
                    f"EduRemap JSD = {j.get('EduRemap', '–')}. JSD 0 = identik dengan label manusia, 1 = berbeda total.")
-    st.info("Hambatan di atas masih berupa dugaan dari komentar publik. Pastikan pada siswa Anda melalui menu "
+    st.info("Hambatan di atas masih berupa dugaan dari komentar publik dan perlu dikonfirmasi pada siswa melalui menu "
             "**2. Buat Asesmen**.")
 
 elif menu.startswith("2"):
@@ -303,8 +303,8 @@ elif menu.startswith("4"):
         row=alt.Row("Kategori:N", title=None, header=alt.Header(labelAngle=0, labelAlign="left")),
         tooltip=["Kategori", "Sumber", "Persen"]).properties(height=50), width="stretch")
     st.caption("Persentase kategori hambatan. Pola yang mirip menunjukkan keselarasan awal antara dugaan dari komentar "
-               "dan kondisi kelas Anda; ini mendukung dugaan, bukan membuktikannya. Pola yang berbeda berarti kelas Anda "
-               "punya kebutuhan sendiri: ikuti hasil asesmen kelas.")
+               "dan kondisi kelas. Kemiripan ini mendukung dugaan, bukan membuktikannya. Bila polanya berbeda, kelas punya "
+               "kebutuhan sendiri dan hasil asesmen kelas yang dipakai.")
     st.subheader("Kelompok siswa")
     urutan = ["Hambatan Konsep", "Hambatan Prosedur", "Hambatan Prasyarat", "Hambatan Ketelitian",
               "Belum tahu (ajar ulang dasar)", "Perlu observasi", "Data belum cukup", "Siap (pengayaan)"]
@@ -361,8 +361,8 @@ else:
             if len(of):
                 with st.expander("Cek overfitting: skor latih vs. validasi silang vs. uji"):
                     st.dataframe(of, hide_index=True, width="stretch")
-                    st.caption("F1 latih mendekati 1 wajar untuk TF-IDF berdimensi tinggi. Yang penting: F1 CV dan F1 uji "
-                               "berdekatan (selisih kecil) → model tidak hanya cocok dengan data latih.")
+                    st.caption("F1 latih mendekati 1 wajar untuk TF-IDF berdimensi tinggi. Yang diperiksa adalah selisih F1 CV "
+                               "dan F1 uji: selisih kecil berarti model tidak hanya cocok dengan data latih.")
             gb = APP / "gambar" / f"cm_{tahap}.png"
             if gb.exists():
                 st.image(str(gb), caption=f"Confusion matrix {judul}", width=420)

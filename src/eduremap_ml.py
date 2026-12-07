@@ -183,7 +183,7 @@ class EmbeddedClassifier(BaseEstimator):
 
 
 def nilai(y, p):
-    """Precision, recall, F1 makro, accuracy, F1 berbobot, dan skor per kelas (dibulatkan 3 angka).
+    """Precision, recall, macro-F1, accuracy, F1 berbobot, dan skor per kelas (dibulatkan 3 angka).
 
     Kelas yang dihitung adalah gabungan kelas di label acuan dan prediksi (perilaku bawaan scikit-learn),
     sama untuk semua kandidat.
@@ -317,7 +317,7 @@ def evaluasi_semua(X_tr, y_tr, X_te, y_te, baseline_aturan, pakai_bert=False, cv
 def model_terbaik(hasil):
     """Nama model terbaik di antara kandidat (bukan baseline aturan).
 
-    Dipilih berdasarkan macro-F1 validasi silang pada data LATIH (cv_f1_mentah, tanpa pembulatan), bukan skor data uji,
+    Dipilih berdasarkan macro-F1 validasi silang pada data latih (cv_f1_mentah, tanpa pembulatan), bukan skor data uji,
     agar data uji tetap murni untuk pelaporan.
     """
     kand = {k: v for k, v in hasil.items() if v["jenis"] in ("Baseline model", "Kandidat")}
@@ -388,7 +388,7 @@ def selisih_keyakinan(model, X):
 
 
 def pilih_ambang(model, X_tr, y_tr, groups_tr=None, cakupan_min=0.8, cv=5):
-    """Ambang selisih keyakinan dipilih dengan validasi silang berkelompok di data LATIH.
+    """Ambang selisih keyakinan dipilih dengan validasi silang berkelompok di data latih.
 
     Komentar dengan selisih di bawah ambang ditandai "Belum jelas" (tidak dipaksa masuk kategori).
     Ambang = nilai yang memaksimalkan macro-F1 pada komentar yang tetap diklasifikasi, dengan syarat
@@ -416,7 +416,7 @@ def pilih_ambang(model, X_tr, y_tr, groups_tr=None, cakupan_min=0.8, cv=5):
 
 
 def nilai_selektif(model, X, y, ambang):
-    """Metrik pada data uji bila komentar berkeyakinan rendah ditandai "Belum jelas" (dilaporkan TERPISAH dari metrik utama)."""
+    """Metrik pada data uji bila komentar berkeyakinan rendah ditandai "Belum jelas" (dilaporkan terpisah dari metrik utama)."""
     marg = selisih_keyakinan(model, X)
     if marg is None or ambang is None:
         return None

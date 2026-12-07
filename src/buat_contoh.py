@@ -1,11 +1,11 @@
-"""Membuat DATA CONTOH agar aplikasi bisa dijalankan sebelum hasil penelitian asli ada.
+"""Membuat data contoh sintetis agar aplikasi bisa dijalankan sebelum hasil penelitian asli ada.
 
 Menghasilkan:
   app/model_t1.joblib, app/model_t2.joblib, app/predictions.csv, app/metrics.json  (bertanda "contoh": true)
   data/simulasi_30_siswa.xlsx   (jawaban four-tier simulasi untuk demo menu Hasil Kelas)
   templates/EduRemap_Template_Jawaban_8soal.xlsx (template kosong 8 soal)
 
-Semua file app/ akan DITIMPA oleh notebook 03 dengan hasil asli. Jangan memakai angka contoh di makalah.
+Notebook 03 menimpa semua berkas app/ di atas dengan hasil asli. Angka dari data contoh tidak dipakai di makalah.
 """
 import json
 import sys

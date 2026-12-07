@@ -1,5 +1,6 @@
 # Data komentar YouTube (tidak dipublikasikan)
-data/
+data/*
+!data/simulasi_30_siswa.xlsx
 app/predictions.csv
 
 # Kredensial
